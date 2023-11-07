@@ -1,1 +1,1 @@
-Welcome to the privacybydesign.pbdf-schememanager wiki!
+- [Setup](Setup)
